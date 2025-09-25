@@ -1,4 +1,5 @@
 Lib/
 Scripts/
+Include/
 pyvenv.cfg
 .gitignore.bak
