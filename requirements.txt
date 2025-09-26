@@ -4,5 +4,7 @@ sqlalchemy
 psycopg2-binary
 pydantic[email]
 python-dotenv
-passlib[bcrypt]
 python-jose[cryptography]
+pydantic-settings
+passlib[bcrypt]
+bcrypt==3.2.0
